@@ -1,0 +1,1 @@
+This is a Discord bot written in Python using discord.py and the Anthropic SDK. Use type hints.
